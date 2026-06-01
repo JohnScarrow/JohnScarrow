@@ -6,46 +6,48 @@ CS student at North Idaho College building across the stack — from x86 Assembl
 
 ## 2026 Highlights
 
+### Battleship ML — [Repo](https://github.com/JohnScarrow/battleship-ml) · [Live Demo](https://johnscarrow.github.io/battleship-ml/)
+C++ Battleship AI that combines four probabilistic signals — a log-learned global heatmap, a live ship-placement coverage map, Monte Carlo sampling, and tactical bonuses — to minimize shots-to-win. The Monte Carlo sampler runs on the GPU via a custom **CUDA kernel** (shared-memory atomics + cuRAND) and falls back to CPU automatically. Includes a multi-threaded CLI tuner with grid-search and online learning modes. Also compiles to **WebAssembly** for a browser demo with a live probability heatmap.
+`C++17` `CUDA` `WebAssembly` `Machine Learning` `Emscripten`
+
+---
+
 ### AutoDetect-Wildlife — [Repo](https://github.com/JohnScarrow/AutoDetect-WIldLife)
-Real-time dashcam wildlife detection using **YOLOv8s + OpenCV**. Runs at 60–80 FPS (vs. ~5–10 FPS with the MegaDetector baseline). Filters to relevant forest-road animals, shows a red close-animal warning when a bounding box exceeds 35% of frame height, and supports a one-line swap to a custom-trained model.
-`Python` `YOLOv8` `OpenCV` `Computer Vision`
+Real-time dashcam wildlife detection using **YOLOv11s + OpenCV**. Runs at 60–80 FPS on a laptop; deploys to a Raspberry Pi 5 as a custom INT8-quantized ONNX model (~3 FPS, no PyTorch required on device). Custom training pipeline merges Roboflow and LILA.science datasets. Supports a headless mode that streams live MJPEG over HTTP.
+`Python` `YOLOv11` `ONNX Runtime` `OpenCV` `Raspberry Pi`
 
 ---
 
 ### Bounty of Juan — [Repo](https://github.com/JohnScarrow/Bounty_of_Juan)
-2D top-down survivor shooter in **C++17 / SFML**. Infinite tiling world, auto-targeting projectiles, wave-based enemy spawning, live HUD (time / kills / accuracy), pause/resume, and a full results screen. Uses a polymorphic `Character` base class shared between the player and enemy types.
+2D top-down survivor shooter in **C++17 / SFML**. Infinite tiling world, auto-targeting projectiles, wave-based enemy spawning, live HUD (time / kills / accuracy), pause/resume, and a full results screen. Uses a polymorphic `Character` base class shared between the player and enemy types. 4-person team project.
 `C++17` `SFML` `OOP` `Game Dev`
 
 ---
 
 ### Wild West Shootout: High Noon — [Repo](https://github.com/JohnScarrow/WIld-West-Shootout-High_Noon)
-A fully playable game written in **x86 Assembly** for the CS-155 final. Manual memory management, register allocation, and direct hardware interaction — low-level programming that most developers never touch.
-`x86 Assembly` `Systems Programming`
+A fully playable game written in **x86-64 Assembly** for the CS-155 final. Manual stack frame management, register allocation by hand, and direct Linux system calls — no C runtime, no standard library.
+`x86-64 Assembly` `NASM` `Systems Programming`
 
 ---
 
-## Other Notable Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Battleship-ML](https://github.com/JohnScarrow/battleship-ml) | AI vs AI Battleship with Monte-Carlo heuristics, live heatmap, compiled to WebAssembly | C++, WASM, Emscripten |
-| [Project-Insight-Hub](https://github.com/JohnScarrow/Project-Insight-Hub) | Full-stack project management platform with RBAC, time tracking, cost monitoring | TypeScript, React, Fastify, PostgreSQL |
-| [merge-word-to-pdf](https://github.com/JohnScarrow/merge-word-to-pdf) | Batch-merges all .docx files in a directory into a single PDF | Python |
+### Project Insight Hub — [Repo](https://github.com/JohnScarrow/Project-Insight-Hub)
+Full-stack project management platform with role-based access control (Admin / Editor / Viewer), task tracking with parent/child relationships, time logging, cost monitoring, and audit logging. Rebuilt from a non-functional codebase into a working prototype.
+`TypeScript` `React` `Fastify` `PostgreSQL` `Prisma`
 
 ---
 
 ## About Me
 
 - CS student at **North Idaho College** — completed another successful year in 2026
-- Strong in **systems programming** (C++, x86 Assembly), **Python ML/CV** (YOLOv8, OpenCV, MediaPipe), and **full-stack web** (TypeScript, React, Express)
+- Strong in **systems programming** (C++17, x86 Assembly, CUDA), **Python ML/CV** (YOLOv11, OpenCV, ONNX), and **full-stack web** (TypeScript, React, Fastify, PostgreSQL)
 - Building toward a career in software engineering with depth across the stack
 
 ## Tech & Tools
 
-**Languages:** C++17, x86 Assembly, Python, TypeScript, JavaScript
-**ML / CV:** YOLOv8, OpenCV, MediaPipe, WebAssembly (Emscripten)
-**Web:** React, Express, Fastify, PostgreSQL
-**Cloud / DevOps:** AWS, GitHub Actions, Docker
+**Languages:** C++17, x86-64 Assembly, Python, TypeScript, JavaScript, CUDA
+**ML / CV:** YOLOv11, OpenCV, ONNX Runtime, WebAssembly (Emscripten)
+**Web:** React, Fastify, PostgreSQL, Prisma, Tailwind CSS
+**Cloud / DevOps:** AWS, GitHub Actions
 
 ---
 
