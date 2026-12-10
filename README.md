@@ -32,7 +32,7 @@ A fully playable game written in **x86-64 Assembly** for the CS-155 final. Manua
 
 ### Project Insight Hub — [Repo](https://github.com/JohnScarrow/Project-Insight-Hub)
 Full-stack project management platform with role-based access control (Admin / Editor / Viewer), task tracking with parent/child relationships, time logging, cost monitoring, and audit logging. Rebuilt from a non-functional codebase into a working prototype.
-`TypeScript` `React` `Fastify` `PostgreSQL` `Prisma`
+`TypeScript` `React` `Fastify` `PostgreSQL`
 
 ---
 
@@ -46,7 +46,7 @@ Full-stack project management platform with role-based access control (Admin / E
 
 **Languages:** C++17, x86-64 Assembly, Python, TypeScript, JavaScript, CUDA
 **ML / CV:** YOLOv11, OpenCV, ONNX Runtime, WebAssembly (Emscripten)
-**Web:** React, Fastify, PostgreSQL, Prisma, Tailwind CSS
+**Web:** React, Fastify, PostgreSQL
 **Cloud / DevOps:** AWS, GitHub Actions
 
 ---
