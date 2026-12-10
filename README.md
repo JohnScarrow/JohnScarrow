@@ -25,8 +25,8 @@ Real-time dashcam wildlife detection using **YOLOv11s + OpenCV**. Runs at 60–8
 ---
 
 ### Wild West Shootout: High Noon — [Repo](https://github.com/JohnScarrow/WIld-West-Shootout-High_Noon)
-A fully playable game written in **x86-64 Assembly** for the CS-155 final. Manual stack frame management, register allocation by hand, and direct Linux system calls — no C runtime, no standard library.
-`x86-64 Assembly` `NASM` `Systems Programming`
+A fully playable game written in **LC-3 Assembly** for the CS-155 final. Manual stack frame management, register allocation by hand — no C runtime, no standard library.
+`LC-3 Assembly` `Systems Programming`
 
 ---
 
@@ -44,7 +44,7 @@ Full-stack project management platform with role-based access control (Admin / E
 
 ## Tech & Tools
 
-**Languages:** C++17, x86-64 Assembly, Python, TypeScript, JavaScript, CUDA
+**Languages:** C++17, LC-3 Assembly, Python, TypeScript, JavaScript, CUDA
 **ML / CV:** YOLOv11, OpenCV, ONNX Runtime, WebAssembly (Emscripten)
 **Web:** React, Fastify, PostgreSQL
 **Cloud / DevOps:** AWS, GitHub Actions
