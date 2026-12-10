@@ -53,6 +53,7 @@ Full-stack project management platform with role-based access control (Admin / E
 
 ## Contact
 
+- **Email:** john@johnscarrow.dev
 - **Portfolio:** [johnscarrow.github.io](https://johnscarrow.github.io/)
 - **LinkedIn:** [linkedin.com/in/johnascarrow](https://www.linkedin.com/in/johnascarrow/)
 - **Live Demo:** [Battleship-ML WebAssembly](https://johnscarrow.github.io/battleship-ml/)
